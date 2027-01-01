@@ -1,8 +1,8 @@
 {
-    "versionCode": 5,
-    "versionName": "0.4.0",
-    "apk": "DriveDeck-0.4.0.apk",
-    "sha256": "30e1dbc2e9b1c18c6f6e0b1639e1319b47f82f154a1d443b07731b1e810f0881",
+    "versionCode": 6,
+    "versionName": "0.4.1",
+    "apk": "DriveDeck-0.4.1.apk",
+    "sha256": "2d08dfb104b688a5620e1949500072fff42246f70a7dea7e2e372c9bd75aa7fe",
     "minSdk": 26,
-    "notes": "Theme Neon m\u1edbi: dashboard chia \u00f4, t\u1ef1 ch\u1ecdn app ho\u1eb7c widget cho t\u1eebng \u00f4, 4 ki\u1ec3u b\u1ed1 c\u1ee5c.\nTh\u00eam \u0111\u1ed3ng h\u1ed3 kim, ng\u00e0y \u00e2m l\u1ecbch, qu\u00e3ng \u0111\u01b0\u1eddng v\u00e0 th\u1eddi gian chuy\u1ebfn \u0111i.\nCh\u1ea9n \u0111o\u00e1n xe: nh\u1eadp token t\u1eeb \u0111i\u1ec7n tho\u1ea1i b\u1eb1ng m\u00e3 QR."
+    "notes": "Theme Neon: t\u1ed1c \u0111\u1ed9 l\u1edbn h\u01a1n trong v\u00f2ng cung neon, h\u01b0\u1edbng r\u1ebd t\u00e1ch m\u0169i t\u00ean v\u00e0 kho\u1ea3ng c\u00e1ch, gi\u1edd to h\u01a1n, \u00f4 YouTube r\u1ed9ng h\u01a1n.\nCh\u1eef l\u1edbn h\u01a1n, dock kh\u00f4ng c\u00f2n c\u1eaft t\u00ean app.\nC\u00e1c widget c\u1ea1nh app kh\u00f4ng c\u00f2n b\u1ecb c\u1eaft ngang."
 }

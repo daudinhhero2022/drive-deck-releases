@@ -9,7 +9,7 @@ Launcher cho màn hình Android trên ô tô: tốc độ, chỉ đường, nh�
 ## Giao diện
 
 ### Theme Neon, tự chọn nội dung từng ô
-Nền đêm viền neon. Ô chính có chiếc xe chạy theo tốc độ thật và hướng rẽ tiếp theo. Có đồng hồ kim, ngày âm lịch, quãng đường và thời gian chuyến đi. Chọn vòng xanh cam tại **Cài đặt → Giao diện**.
+Nền đêm viền neon. Ô chính có chiếc xe chạy theo tốc độ thật và hướng rẽ tiếp theo. Có tốc độ trong vòng cung neon, giờ lớn, ngày âm lịch, quãng đường và thời gian chuyến đi. Chọn vòng xanh cam tại **Cài đặt → Giao diện**.
 
 Nhấn **Sửa ô** để chọn 1 trong 4 kiểu chia ô, rồi đặt app hoặc widget bạn muốn vào từng ô.
 
@@ -58,7 +58,7 @@ Chọn Standard hoặc Root. Bản mới được kiểm tra, tải và cài nga
 
 <img src="images/portrait.png" alt="Dashboard trên màn hình dọc" width="360">
 
-*Ảnh dựng từ giao diện thật của ứng dụng với dữ liệu và biểu tượng mẫu. Riêng các ảnh hai ứng dụng chạy song song chụp trên emulator Android 11.*
+*Ảnh dựng từ giao diện thật của ứng dụng với dữ liệu và biểu tượng mẫu. Riêng các ảnh hai ứng dụng chạy song song chụp trên emulator Android 11, từ các bản trước 0.4.1.*
 
 ## Hai chế độ
 
