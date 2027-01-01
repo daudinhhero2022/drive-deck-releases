@@ -1,8 +1,8 @@
 {
-    "versionCode": 4,
-    "versionName": "0.3.0",
-    "apk": "DriveDeck-0.3.0.apk",
-    "sha256": "ce06781da9320bbf74fd5a1a7009d7646af1a2742da8917e720a2f7230e439e6",
+    "versionCode": 5,
+    "versionName": "0.4.0",
+    "apk": "DriveDeck-0.4.0.apk",
+    "sha256": "30e1dbc2e9b1c18c6f6e0b1639e1319b47f82f154a1d443b07731b1e810f0881",
     "minSdk": 26,
-    "notes": "Th\u00eam trang Ch\u1ea9n \u0111o\u00e1n xe: thu th\u1eadp th\u00f4ng tin m\u00e0n h\u00ecnh v\u00e0 t\u00edn hi\u1ec7u c\u1eeda, camera \u0111\u1ec3 l\u00e0m widget xe.\n\u1ea8n m\u1ee5c T\u1eeb xa."
+    "notes": "Theme Neon m\u1edbi: dashboard chia \u00f4, t\u1ef1 ch\u1ecdn app ho\u1eb7c widget cho t\u1eebng \u00f4, 4 ki\u1ec3u b\u1ed1 c\u1ee5c.\nTh\u00eam \u0111\u1ed3ng h\u1ed3 kim, ng\u00e0y \u00e2m l\u1ecbch, qu\u00e3ng \u0111\u01b0\u1eddng v\u00e0 th\u1eddi gian chuy\u1ebfn \u0111i.\nCh\u1ea9n \u0111o\u00e1n xe: nh\u1eadp token t\u1eeb \u0111i\u1ec7n tho\u1ea1i b\u1eb1ng m\u00e3 QR."
 }

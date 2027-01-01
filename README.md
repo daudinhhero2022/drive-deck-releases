@@ -4,9 +4,26 @@ Launcher cho màn hình Android trên ô tô: tốc độ, chỉ đường, nh�
 
 **Tải bản mới nhất: [daudinhhero2022.github.io/drive-deck-releases](https://daudinhhero2022.github.io/drive-deck-releases)**
 
-![Dashboard ban ngày: tốc độ, đồng hồ, thời tiết, điều khiển nhanh và trình phát nhạc](images/home-day.png)
+![Theme Neon: YouTube, xe và tốc độ, đồng hồ, âm lịch, chuyến đi và thanh nhạc](images/neon.png)
 
 ## Giao diện
+
+### Theme Neon, tự chọn nội dung từng ô
+Nền đêm viền neon. Ô chính có chiếc xe chạy theo tốc độ thật và hướng rẽ tiếp theo. Có đồng hồ kim, ngày âm lịch, quãng đường và thời gian chuyến đi. Chọn vòng xanh cam tại **Cài đặt → Giao diện**.
+
+Nhấn **Sửa ô** để chọn 1 trong 4 kiểu chia ô, rồi đặt app hoặc widget bạn muốn vào từng ô.
+
+| Sửa ô | Kiểu sáu ô (Standard) |
+|---|---|
+| ![Chế độ sửa ô](images/neon-edit.png) | ![Sáu ô gồm app, đồng hồ, tốc độ, điều khiển và chuyến đi](images/neon-grid.png) |
+
+Ở chế độ Root, app chạy ngay trong ô, tối đa 3 app cùng lúc. Ở chế độ Standard, ô hiện biểu tượng và chỉ đường của app, chạm để mở.
+
+![Hai ứng dụng chạy trong ô của theme Neon, chụp trên emulator](images/neon-apps.png)
+
+### Dashboard ban ngày
+
+![Dashboard ban ngày: tốc độ, đồng hồ, thời tiết, điều khiển nhanh và trình phát nhạc](images/home-day.png)
 
 ### Dashboard ban đêm
 Tự đổi ngày và đêm theo giờ. Dock đặt bên trái, bên dưới hoặc bên phải. Widget YouTube/Web nằm ngay trên dashboard.
@@ -24,7 +41,7 @@ Chạy hai ứng dụng thật cạnh nhau trong dashboard, thao tác riêng t�
 ![Hai ứng dụng chạy song song, chụp trên emulator](images/two-apps.png)
 
 ### Ứng dụng và phong cách
-Tìm ứng dụng không cần gõ dấu. Có 5 phong cách màu và hình nền tùy chọn.
+Tìm ứng dụng không cần gõ dấu. Có 6 phong cách và hình nền tùy chọn.
 
 | Danh sách ứng dụng | Phong cách |
 |---|---|
@@ -41,7 +58,7 @@ Chọn Standard hoặc Root. Bản mới được kiểm tra, tải và cài nga
 
 <img src="images/portrait.png" alt="Dashboard trên màn hình dọc" width="360">
 
-*Ảnh dựng từ giao diện thật của ứng dụng với dữ liệu và biểu tượng mẫu. Riêng ảnh hai ứng dụng song song chụp trên emulator Android 11.*
+*Ảnh dựng từ giao diện thật của ứng dụng với dữ liệu và biểu tượng mẫu. Riêng các ảnh hai ứng dụng chạy song song chụp trên emulator Android 11.*
 
 ## Hai chế độ
 
@@ -50,7 +67,7 @@ Chọn Standard hoặc Root. Bản mới được kiểm tra, tải và cài nga
 | Dashboard, theme, khóa PIN, cấu hình từ xa | Có | Có |
 | Tốc độ GPS, thời tiết, nhạc, YouTube/Web, chỉ đường | Có | Có |
 | Nhúng widget của app khác (tối đa 3) | Có | Có |
-| Hai ứng dụng song song | Không | Android 10 trở lên |
+| Chạy app thật trong dashboard | Không | Android 10 trở lên; 2 app, theme Neon 3 app |
 | Wi-Fi, Bluetooth | Mở cài đặt của máy | Bật tắt trực tiếp |
 | Cập nhật | Android hỏi xác nhận | Cài thẳng |
 
@@ -65,6 +82,7 @@ Các bản sau: vào **Cài đặt → Cập nhật**.
 ## Lưu ý
 
 - Mới chạy thử trên emulator Android 11, chưa thử trên màn hình ô tô thật.
+- Quãng đường có dấu ≈ khi một phần chặng đi trong lúc app khác mở toàn màn hình; số này thường thấp hơn thực tế.
 - YouTube có thể dừng khi mở app khác toàn màn hình.
 - DriveDeck không liên kết với Google, YouTube hay các ứng dụng được nhắc đến.
 
