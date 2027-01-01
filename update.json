@@ -1,8 +1,8 @@
 {
-    "versionCode": 3,
-    "versionName": "0.2.1",
-    "apk": "DriveDeck-0.2.1.apk",
-    "sha256": "a1048be81254fa6002252fa22c2b1b157457037c62f1c7dee672bcfab346d97c",
+    "versionCode": 4,
+    "versionName": "0.3.0",
+    "apk": "DriveDeck-0.3.0.apk",
+    "sha256": "ce06781da9320bbf74fd5a1a7009d7646af1a2742da8917e720a2f7230e439e6",
     "minSdk": 26,
-    "notes": "C\u1eadp nh\u1eadt ngay trong \u1ee9ng d\u1ee5ng: t\u1ef1 ki\u1ec3m tra b\u1ea3n m\u1edbi, t\u1ea3i v\u1ec1 v\u00e0 c\u00e0i \u0111\u1eb7t."
+    "notes": "Th\u00eam trang Ch\u1ea9n \u0111o\u00e1n xe: thu th\u1eadp th\u00f4ng tin m\u00e0n h\u00ecnh v\u00e0 t\u00edn hi\u1ec7u c\u1eeda, camera \u0111\u1ec3 l\u00e0m widget xe.\n\u1ea8n m\u1ee5c T\u1eeb xa."
 }
