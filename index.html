@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải DriveDeck</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; padding: 32px 24px; color: #f2f6ff; background: #0b1526; font: 18px/1.5 Roboto, system-ui, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 40px; font-weight: 600; line-height: 1.2; }
+  p { margin: 0 0 24px; color: #b4c0d6; }
+  a { color: #7db8ff; }
+  .download { display: inline-block; margin-bottom: 12px; padding: 18px 36px; border-radius: 40px; background: #59a8ff; color: #06101f; font-size: 22px; font-weight: 600; text-decoration: none; }
+  .download:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  img { display: block; width: 100%; height: auto; border-radius: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DriveDeck</h1>
+  <p>Launcher cho màn hình Android trên ô tô. Cần Android 8.0 trở lên.</p>
+  <a class="download" id="download" href="https://github.com/daudinhhero2022/drive-deck-releases">Tải APK</a>
+  <p>Nếu Android hỏi, hãy cho phép trình duyệt cài ứng dụng. <a href="https://github.com/daudinhhero2022/drive-deck-releases">Xem giao diện và hướng dẫn</a></p>
+  <img src="images/home-day.png" width="1280" height="750" alt="Dashboard DriveDeck: tốc độ, đồng hồ, thời tiết và trình phát nhạc">
+</main>
+<script>
+  // Old in-car browsers may lack fetch. Without this script the button opens the repository instead.
+  var request = new XMLHttpRequest();
+  request.open('GET', 'update.json?t=' + Date.now());
+  request.onload = function () {
+    if (request.status !== 200) return;
+    var release = JSON.parse(request.responseText);
+    var link = document.getElementById('download');
+    link.href = release.apk;
+    link.textContent = 'Tải DriveDeck ' + release.versionName;
+  };
+  request.send();
+</script>
+</body>
+</html>
