@@ -2,7 +2,7 @@
 
 Launcher cho màn hình Android trên ô tô: tốc độ, chỉ đường, nhạc và ứng dụng trên cùng một dashboard. Cần Android 8.0 trở lên.
 
-**[Tải DriveDeck 0.2.1 (APK)](https://github.com/daudinhhero2022/drive-deck-releases/raw/main/DriveDeck-0.2.1.apk)**
+**Tải bản mới nhất: [daudinhhero2022.github.io/drive-deck-releases](https://daudinhhero2022.github.io/drive-deck-releases)**
 
 ![Dashboard ban ngày: tốc độ, đồng hồ, thời tiết, điều khiển nhanh và trình phát nhạc](images/home-day.png)
 
@@ -56,7 +56,7 @@ Chọn Standard hoặc Root. Bản mới được kiểm tra, tải và cài nga
 
 ## Cài đặt
 
-1. Tải APK ở trên và cài vào màn hình xe.
+1. Mở link tải ở trên bằng trình duyệt trên màn hình xe, tải APK rồi cài.
 2. Mở DriveDeck, chọn **Đặt làm màn hình chính**.
 3. Cấp quyền tại **Cài đặt → Quyền**.
 
