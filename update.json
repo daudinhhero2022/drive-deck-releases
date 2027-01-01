@@ -1,8 +1,8 @@
 {
-    "versionCode": 6,
-    "versionName": "0.4.1",
-    "apk": "DriveDeck-0.4.1.apk",
-    "sha256": "2d08dfb104b688a5620e1949500072fff42246f70a7dea7e2e372c9bd75aa7fe",
+    "versionCode": 7,
+    "versionName": "0.4.2",
+    "apk": "DriveDeck-0.4.2.apk",
+    "sha256": "77e0563f1f55f30b79b437df18887b55c519d83f15818eb2fd40f4087f7fbf9e",
     "minSdk": 26,
-    "notes": "Theme Neon: t\u1ed1c \u0111\u1ed9 l\u1edbn h\u01a1n trong v\u00f2ng cung neon, h\u01b0\u1edbng r\u1ebd t\u00e1ch m\u0169i t\u00ean v\u00e0 kho\u1ea3ng c\u00e1ch, gi\u1edd to h\u01a1n, \u00f4 YouTube r\u1ed9ng h\u01a1n.\nCh\u1eef l\u1edbn h\u01a1n, dock kh\u00f4ng c\u00f2n c\u1eaft t\u00ean app.\nC\u00e1c widget c\u1ea1nh app kh\u00f4ng c\u00f2n b\u1ecb c\u1eaft ngang."
+    "notes": "Theme Neon c\u00f3 th\u00eam b\u1ea3n ban ng\u00e0y: n\u1ec1n xanh d\u1ecbu, ch\u1eef r\u00f5, kh\u00f4ng ch\u00f3i. T\u1ef1 \u0111\u1ed5i ng\u00e0y v\u00e0 \u0111\u00eam theo gi\u1edd, ho\u1eb7c ch\u1ecdn c\u1ed1 \u0111\u1ecbnh trong C\u00e0i \u0111\u1eb7t \u2192 Giao di\u1ec7n."
 }
