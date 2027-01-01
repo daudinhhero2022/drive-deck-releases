@@ -21,6 +21,8 @@ Nhấn **Sửa ô** để chọn 1 trong 5 kiểu chia ô, rồi đặt app ho�
 |---|---|
 | ![Chế độ sửa ô](images/neon-edit.png) | ![Sáu ô gồm app, đồng hồ, tốc độ, điều khiển và chuyến đi](images/neon-grid.png) |
 
+Widget của app khác, ví dụ Vietmap Live, đặt thẳng vào một ô: **Sửa ô → Đổi nội dung → Widget app khác**.
+
 Ở chế độ Root, app chạy ngay trong ô, tối đa 3 app cùng lúc. Ở chế độ Standard, ô hiện biểu tượng và chỉ đường của app, chạm để mở.
 
 ![Hai ứng dụng chạy trong ô của theme Neon, chụp trên emulator](images/neon-apps.png)
