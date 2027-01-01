@@ -15,7 +15,7 @@ Theme tự đổi bản ngày và đêm theo giờ, hoặc chọn cố định t
 
 ![Theme Neon ban ngày](images/neon-day.png)
 
-Nhấn **Sửa ô** để chọn 1 trong 4 kiểu chia ô, rồi đặt app hoặc widget bạn muốn vào từng ô.
+Nhấn **Sửa ô** để chọn 1 trong 5 kiểu chia ô, rồi đặt app hoặc widget bạn muốn vào từng ô.
 
 | Sửa ô | Kiểu sáu ô (Standard) |
 |---|---|
@@ -24,6 +24,13 @@ Nhấn **Sửa ô** để chọn 1 trong 4 kiểu chia ô, rồi đặt app ho�
 Ở chế độ Root, app chạy ngay trong ô, tối đa 3 app cùng lúc. Ở chế độ Standard, ô hiện biểu tượng và chỉ đường của app, chạm để mở.
 
 ![Hai ứng dụng chạy trong ô của theme Neon, chụp trên emulator](images/neon-apps.png)
+
+### Theme Silver
+Tông bạc dịu, không chói. Một ô lớn, ba ô nhỏ gồm chỉ đường, nhạc và chuyến đi; giờ và sóng nằm trên dock. Nội dung từng ô đổi được như theme Neon. Chọn vòng bạc tại **Cài đặt → Giao diện**.
+
+| Ban ngày | Ban đêm |
+|---|---|
+| ![Theme Silver ban ngày](images/silver-day.png) | ![Theme Silver ban đêm](images/silver-night.png) |
 
 ### Dashboard ban ngày
 
@@ -45,7 +52,7 @@ Chạy hai ứng dụng thật cạnh nhau trong dashboard, thao tác riêng t�
 ![Hai ứng dụng chạy song song, chụp trên emulator](images/two-apps.png)
 
 ### Ứng dụng và phong cách
-Tìm ứng dụng không cần gõ dấu. Có 6 phong cách và hình nền tùy chọn.
+Tìm ứng dụng không cần gõ dấu. Có 7 phong cách và hình nền tùy chọn.
 
 | Danh sách ứng dụng | Phong cách |
 |---|---|
@@ -71,7 +78,7 @@ Chọn Standard hoặc Root. Bản mới được kiểm tra, tải và cài nga
 | Dashboard, theme, khóa PIN, cấu hình từ xa | Có | Có |
 | Tốc độ GPS, thời tiết, nhạc, YouTube/Web, chỉ đường | Có | Có |
 | Nhúng widget của app khác (tối đa 3) | Có | Có |
-| Chạy app thật trong dashboard | Không | Android 10 trở lên; 2 app, theme Neon 3 app |
+| Chạy app thật trong dashboard | Không | Android 10 trở lên; 2 app, theme Neon và Silver 3 app |
 | Wi-Fi, Bluetooth | Mở cài đặt của máy | Bật tắt trực tiếp |
 | Cập nhật | Android hỏi xác nhận | Cài thẳng |
 

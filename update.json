@@ -1,8 +1,8 @@
 {
-    "versionCode": 7,
-    "versionName": "0.4.2",
-    "apk": "DriveDeck-0.4.2.apk",
-    "sha256": "77e0563f1f55f30b79b437df18887b55c519d83f15818eb2fd40f4087f7fbf9e",
+    "versionCode": 8,
+    "versionName": "0.5.0",
+    "apk": "DriveDeck-0.5.0.apk",
+    "sha256": "fbbe5160ef6ca575802a74f4e9c66981a3ee535e02a895fed0cd034b9907134c",
     "minSdk": 26,
-    "notes": "Theme Neon c\u00f3 th\u00eam b\u1ea3n ban ng\u00e0y: n\u1ec1n xanh d\u1ecbu, ch\u1eef r\u00f5, kh\u00f4ng ch\u00f3i. T\u1ef1 \u0111\u1ed5i ng\u00e0y v\u00e0 \u0111\u00eam theo gi\u1edd, ho\u1eb7c ch\u1ecdn c\u1ed1 \u0111\u1ecbnh trong C\u00e0i \u0111\u1eb7t \u2192 Giao di\u1ec7n."
+    "notes": "Theme Silver m\u1edbi: t\u00f4ng b\u1ea1c, m\u1ed9t \u00f4 l\u1edbn v\u00e0 ba \u00f4 nh\u1ecf, gi\u1edd v\u00e0 s\u00f3ng n\u1eb1m tr\u00ean dock, c\u00f3 b\u1ea3n ng\u00e0y v\u00e0 \u0111\u00eam.\nTh\u00eam ki\u1ec3u chia \u00f4 \"M\u1ed9t \u00f4 l\u1edbn, ba \u00f4 nh\u1ecf\" v\u00e0 \u00f4 tr\u00ecnh ph\u00e1t nh\u1ea1c, d\u00f9ng \u0111\u01b0\u1ee3c cho c\u1ea3 theme Neon."
 }
